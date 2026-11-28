@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-11-27T16:44:21+00:00",
+  "updatedAt": "2026-11-28T15:36:47+00:00",
   "actual": {
     "pl_top6": [
       "Arsenal",
       "Brighton Hove",
       "Man City",
       "Liverpool",
-      "Bournemouth",
-      "Brentford"
+      "Brentford",
+      "Leeds United"
     ],
     "pl_bottom3": [
       "Sunderland",
@@ -16,7 +16,7 @@
     ],
     "champ_promotion": [
       "Middlesbrough",
-      "Stoke",
+      "Wolverhampton",
       null
     ],
     "top_scorers": [
