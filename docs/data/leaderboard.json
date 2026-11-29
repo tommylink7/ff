@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-11-28T15:36:47+00:00",
+  "updatedAt": "2026-11-29T15:38:34+00:00",
   "actual": {
     "pl_top6": [
       "Arsenal",
       "Brighton Hove",
       "Man City",
       "Liverpool",
-      "Brentford",
-      "Leeds United"
+      "Bournemouth",
+      "Brentford"
     ],
     "pl_bottom3": [
       "Sunderland",
@@ -165,9 +165,9 @@
         "goals": [
           0,
           0,
-          3
+          4
         ],
-        "total": 3,
+        "total": 4,
         "bust": false
       },
       "categories": [
@@ -511,11 +511,11 @@
           "Watkins"
         ],
         "goals": [
-          3,
+          4,
           0,
           0
         ],
-        "total": 3,
+        "total": 4,
         "bust": false
       },
       "categories": [
@@ -976,10 +976,10 @@
         ],
         "goals": [
           0,
-          3,
+          4,
           0
         ],
-        "total": 3,
+        "total": 4,
         "bust": false
       },
       "categories": [
