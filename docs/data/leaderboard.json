@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T13:16:01+00:00",
+  "updatedAt": "2026-12-27T13:27:38+00:00",
   "actual": {
     "pl_top6": [
       "Arsenal",
@@ -10,8 +10,8 @@
       "Leeds United"
     ],
     "pl_bottom3": [
-      "Crystal Palace",
       "Ipswich Town",
+      "Crystal Palace",
       "Man United"
     ],
     "champ_promotion": [
@@ -22,7 +22,7 @@
     "top_scorers": [
       "Haaland"
     ],
-    "top_scorer_goals": 15,
+    "top_scorer_goals": 16,
     "decided": {
       "Player of the Year": null,
       "Young Player of the Year": null,
@@ -397,9 +397,9 @@
         "goals": [
           3,
           0,
-          15
+          16
         ],
-        "total": 18,
+        "total": 19,
         "bust": false
       },
       "categories": [
