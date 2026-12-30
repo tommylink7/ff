@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-29T15:07:01+00:00",
+  "updatedAt": "2026-12-30T14:27:00+00:00",
   "actual": {
     "pl_top6": [
       "Arsenal",
       "Man City",
       "Brighton Hove",
+      "Leeds United",
       "Liverpool",
-      "Aston Villa",
-      "Leeds United"
+      "Aston Villa"
     ],
     "pl_bottom3": [
       "Fulham",
@@ -16,7 +16,7 @@
     ],
     "champ_promotion": [
       "Middlesbrough",
-      "Wolverhampton",
+      "Stoke",
       null
     ],
     "top_scorers": [
@@ -154,8 +154,8 @@
     {
       "rank": 2,
       "name": "Deano",
-      "total": 23,
-      "exactHits": 1,
+      "total": 20,
+      "exactHits": 0,
       "blackjack": {
         "players": [
           "Salah",
@@ -174,7 +174,7 @@
         {
           "key": "pl_top6",
           "label": "Premier League top 6",
-          "points": 23
+          "points": 20
         },
         {
           "key": "pl_bottom3",
